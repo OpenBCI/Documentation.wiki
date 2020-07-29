@@ -36,3 +36,37 @@ Requirements:
 1. Once approved, a maintainer will then manually push these changes to the live site. In the future, we may use CI/CD to automate this.
 1. On Mac, while working directly with the `upstream/master` branch, type `export GIT_USER=USERNAME; npm run publish-gh-pages`. Please put your GitHub username in place of `USERNAME`.
 1. This will trigger the site to be built and published to the gh-pages branch. All done!
+
+___
+
+### Important files for the website:
+`siteConfig.js`
+- Controls the site header and main formatting. It is written in JavaScript.
+`sidebars.json`
+- Controls the pages sidebars.
+`Footer.js`
+- Controls the footer of the website.
+
+### How to add a new Doc
+Make a new markdown file in the docs folder. Make sure it has the .md extension.
+Add these lines at the top of the file:
+---
+id: “A short id name”
+title: “The title of the document. This will appear on the sidebar and as the title of the document”
+---
+Go to the sidebars.json file and add the file to the documentation sidebar. It should be filepathFromDocs/idname e.g. "01GettingStarted/GettingStartedLanding"
+
+### Special Markdown Formatting
+To add images to the docs the formatting is (make sure the folder names don’t have spaces):
+![imageID](assets/folderName/imageName.extension)
+Example:
+	![SWITCH UP](assets/GanglionImages/ganglion_SW_UP.png)  
+To link to another document in the docs the formatting is:
+[name](pathFromDocs/File_name.md)
+Example:
+[Spec Overview](03Ganglion/02-Ganglion.md)
+To link to a specific header in a document(If the subtitle has spaces add “-”):
+[name](pathFromDocs/File_name.md#subtitle)
+Example:
+[Spec Overview](03Ganglion/02-Ganglion.md##push-button)
+
