@@ -57,16 +57,22 @@ title: “The title of the document. This will appear on the sidebar and as the 
 Go to the sidebars.json file and add the file to the documentation sidebar. It should be filepathFromDocs/idname e.g. "01GettingStarted/GettingStartedLanding"
 
 ### Special Markdown Formatting
+
 To add images to the docs the formatting is (make sure the folder names don’t have spaces):
-![imageID](assets/folderName/imageName.extension)
+\![imageID](assets/folderName/imageName.extension)
+
 Example:
-	![SWITCH UP](assets/GanglionImages/ganglion_SW_UP.png)  
+\![SWITCH UP](assets/GanglionImages/ganglion_SW_UP.png) 
+ 
 To link to another document in the docs the formatting is:
 [name](pathFromDocs/File_name.md)
+
 Example:
 [Spec Overview](03Ganglion/02-Ganglion.md)
+
 To link to a specific header in a document(If the subtitle has spaces add “-”):
 [name](pathFromDocs/File_name.md#subtitle)
+
 Example:
 [Spec Overview](03Ganglion/02-Ganglion.md##push-button)
 
