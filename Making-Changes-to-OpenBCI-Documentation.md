@@ -36,6 +36,3 @@ Requirements:
 1. Once approved, a maintainer will then manually push these changes to the live site. In the future, we may use CI/CD to automate this.
 1. On Mac, while working directly with the `upstream/master` branch, type `export GIT_USER=USERNAME; npm run publish-gh-pages`. Please put your GitHub username in place of `USERNAME`.
 1. This will trigger the site to be built and published to the gh-pages branch. All done!
-
-
-OpenBCI is committed to helping make neuroscience more accessible for everyone, and we are dedicated to improving our documentation. If you need help with this process, you are welcome to make an issue here: https://github.com/OpenBCI/Documentation/issues. Take care!
