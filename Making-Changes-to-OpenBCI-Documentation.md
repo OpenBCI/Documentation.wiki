@@ -13,7 +13,7 @@ Requirements:
 1. Fork the OpenBCI Documentation Repo https://github.com/OpenBCI/Documentation.
 1. Clone this to your local machine.
 1. Open the containing folder using Visual Studio Code.
-1. Press CMD+` or Control+` to open up the Terminal in Visual Studio Code.
+1. Press CMD+"`" or Control+"`" to open up the Terminal in Visual Studio Code.
 1. Type `cd website`
 1. Type `npm install`
 1. Type `npm start`
