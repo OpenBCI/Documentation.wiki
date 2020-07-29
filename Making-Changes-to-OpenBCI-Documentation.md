@@ -34,7 +34,7 @@ Requirements:
 
 ## Pushing to the live site
 1. Once approved, a maintainer will then manually push these changes to the live site. In the future, we may use CI/CD to automate this.
-1. On Mac, while working directly with the `upstream/master` branch, type `export GIT_USER=retiutut; npm run publish-gh-pages`.
+1. On Mac, while working directly with the `upstream/master` branch, type `export GIT_USER=USERNAME; npm run publish-gh-pages`. Please put your GitHub username in place of `USERNAME`.
 1. This will trigger the site to be built and published to the gh-pages branch. All done!
 
 
