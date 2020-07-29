@@ -40,7 +40,7 @@ Requirements:
 ___
 
 ### Important files for the website:
-- `siteConfig.js` - Controls the site header and main formatting. It is written in JavaScript
+- `siteConfig.js` - Controls the site header and main formatting. It is written in JavaScript.
 - `sidebars.json` - Controls the pages sidebars.
 - `Footer.js` - Controls the footer of the website.
 
