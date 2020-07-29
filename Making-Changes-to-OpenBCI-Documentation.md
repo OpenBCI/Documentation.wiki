@@ -40,12 +40,9 @@ Requirements:
 ___
 
 ### Important files for the website:
-`siteConfig.js`
-- Controls the site header and main formatting. It is written in JavaScript.
-`sidebars.json`
-- Controls the pages sidebars.
-`Footer.js`
-- Controls the footer of the website.
+- `siteConfig.js` - Controls the site header and main formatting. It is written in JavaScript
+- `sidebars.json` - Controls the pages sidebars.
+- `Footer.js` - Controls the footer of the website.
 
 ### How to add a new Doc
 Make a new markdown file in the docs folder. Make sure it has the .md extension.
