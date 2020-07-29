@@ -1,0 +1,1 @@
+OpenBCI is committed to helping make neuroscience more accessible for everyone, and we are dedicated to improving our documentation. If you need help with this process, you are welcome to make an issue here: https://github.com/OpenBCI/Documentation/issues. Take care!
