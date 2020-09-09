@@ -34,7 +34,7 @@ Requirements:
 
 ## Pushing to the live site
 1. Once approved, a maintainer or the Pull Request author will merge the Pull Request.
-1. Merging to master branch will trigger the site to be built and published to the gh-pages branch. All done!
+1. Merging to `master` branch will trigger the site to be built using Travis CI and published to the `gh-pages` branch. All done!
 
 ___
 
