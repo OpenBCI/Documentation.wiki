@@ -30,12 +30,11 @@ Requirements:
 1. Commit your change.
 1. Review your change using VSCode or GitHub Desktop, then Push your change.
 1. In your web browser, go to https://github.com/OpenBCI/Documentation/pulls and make a pull request asking to merge your `my-fix-1` branch into the upstream `master` branch.
-1. Maintainers will review this PR.
+1. Maintainers will review this Pull Request.
 
 ## Pushing to the live site
-1. Once approved, a maintainer will then manually push these changes to the live site. In the future, we may use CI/CD to automate this.
-1. On Mac, while working directly with the `upstream/master` branch, type `export GIT_USER=USERNAME; npm run publish-gh-pages`. Please put your GitHub username in place of `USERNAME`.
-1. This will trigger the site to be built and published to the gh-pages branch. All done!
+1. Once approved, a maintainer or the Pull Request author will merge the Pull Request.
+1. Merging to master branch will trigger the site to be built and published to the gh-pages branch. All done!
 
 ___
 
