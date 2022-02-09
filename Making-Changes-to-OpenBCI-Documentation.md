@@ -17,7 +17,7 @@ Requirements:
 1. Type `cd website`
 1. Type `npm install`
 1. Type `npm start`
-1. You have now built and run the Docs website on your local machine! Now, let's try to make a change.
+1. You have now built and run the Docs website on your local machine! Your default browser or Chrome will try to open automatically to view the local site. Now, let's try to make a change.
 
 ## Making a change to the Docs
 1. Change local branch to `master`
